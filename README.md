@@ -6,6 +6,8 @@ A web application for **NetPoint**, a (fictional) IT & network equipment shop in
 for managing products, categories, suppliers and orders,
 built with **Flask** and **PostgreSQL 16**, packaged with **Docker Compose**.
 
+**Live demo (AWS EC2):** http://16.171.5.39
+
 ## Run
 
 ```bash
